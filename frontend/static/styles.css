@@ -1,0 +1,227 @@
+:root {
+  color-scheme: light;
+  --bg: #0b1220;
+  --card: #111b2e;
+  --text: #e9eefc;
+  --muted: #9fb0d0;
+  --border: rgba(255, 255, 255, 0.08);
+  --accent: #6ea8ff;
+  --accent2: #7cdebf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(1200px 800px at 20% 20%, rgba(110, 168, 255, 0.2), transparent 60%),
+    radial-gradient(1000px 700px at 80% 10%, rgba(124, 222, 191, 0.16), transparent 55%),
+    var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 860px;
+  padding: 24px 16px 48px;
+  margin: 0 auto;
+}
+
+.header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  letter-spacing: 0.2px;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 0;
+}
+
+.card {
+  margin-top: 18px;
+  background: rgba(17, 27, 46, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  backdrop-filter: blur(10px);
+}
+
+button {
+  appearance: none;
+  border: 1px solid rgba(110, 168, 255, 0.35);
+  background: linear-gradient(180deg, rgba(110, 168, 255, 0.25), rgba(110, 168, 255, 0.12));
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  border-color: rgba(110, 168, 255, 0.6);
+}
+
+code {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: 8px;
+}
+
+.pre {
+  margin-top: 12px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: auto;
+}
+
+.error {
+  color: #f87171;
+  margin-top: 6px;
+}
+
+.you-badge {
+  font-size: 1.1em;
+  padding: 8px 12px;
+  background: rgba(110, 168, 255, 0.15);
+  border: 1px solid rgba(110, 168, 255, 0.3);
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.invite-link {
+  margin: 12px 0;
+  padding: 12px;
+  background: rgba(124, 222, 191, 0.1);
+  border: 1px solid rgba(124, 222, 191, 0.25);
+  border-radius: 10px;
+}
+
+.invite-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.invite-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.team-build .team-checkbox {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.team-build .team-checkbox input {
+  margin-right: 8px;
+}
+
+input[type="text"],
+input[type="number"] {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin: 4px 8px 4px 0;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal-content {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  max-width: 420px;
+  width: 90%;
+}
+
+.role-inputs label {
+  display: block;
+  margin: 8px 0;
+}
+
+.role-inputs input[type="number"] {
+  width: 64px;
+  margin-left: 8px;
+}
+
+#assassinationTargets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#assassinationTargets .assassination-target-btn {
+  margin: 0;
+}
+
+.phase-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: rgba(110, 168, 255, 0.2);
+  border: 1px solid rgba(110, 168, 255, 0.4);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.stats-bar {
+  margin: 12px 0;
+  padding: 12px;
+  background: rgba(124, 222, 191, 0.08);
+  border: 1px solid rgba(124, 222, 191, 0.25);
+  border-radius: 10px;
+}
+
+.identity-bar {
+  margin: 12px 0;
+  padding: 12px;
+  background: rgba(110, 168, 255, 0.08);
+  border: 1px solid rgba(110, 168, 255, 0.25);
+  border-radius: 10px;
+}
+
+.identity-summary {
+  cursor: pointer;
+  font-size: 0.95em;
+}
+
+.history-list {
+  margin: 8px 0 12px;
+  padding-left: 20px;
+}
+
+.history-list li {
+  margin: 4px 0;
+}
+
+.history-list .success {
+  color: var(--accent2);
+}
+
+.history-list .fail {
+  color: #f87171;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
